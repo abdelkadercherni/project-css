@@ -1,0 +1,261 @@
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  body {
+    background-color: black;
+  }
+}
+  
+
+
+
+
+#head-TunisiAirWays{
+  background-color: rgba(255, 235, 205, 0.459);
+  margin: 0px;
+  padding: 0px;
+}
+
+
+#container-bar{
+ display:flex;
+ align-items: center;
+}
+
+#container-bar{
+  display: flex;
+  
+}
+
+#TunisiAirWays{
+display: flex;
+justify-content: left;
+color: rgb(73, 7, 35);
+
+}
+
+
+
+
+#input-search{
+  display: flex;
+  margin-left: 1000px;
+  align-items: center;
+  width: 210px;
+  height: 30px;
+  border-radius: 50px;
+  background-color: rgb(42, 62, 40); 
+  color: rgb(22, 168, 88); 
+}
+
+
+#navbar{
+  display: flex;
+  justify-content: space-evenly;
+  
+  #headings-home-navbar{
+    justify-content: space-evenly;
+  }
+}
+
+#container1{
+  font-size: medium;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-width: 580px;
+  border: 2px solid;
+  border-radius: 20px;
+  margin: 20px;
+  padding: 60px;
+  background-color: rgba(153, 155, 155, 0.292);
+  
+}
+
+
+
+#navbar-home{
+  color: rgb(73, 7, 35);
+}
+
+#home-btn{
+  
+  width: 220px;
+  margin: 1px;
+  border: 0px;
+  border-radius: 5px;
+  background-color: black;
+  color: aliceblue;
+  
+
+}
+
+#container2{
+  border: 0.2px solid;
+  margin: 10px;
+  color: rgb(62, 182, 182);
+  border-radius: 590px;
+  background-color: rgb(42, 62, 40);
+  
+  
+  
+  
+}
+
+#cards{
+  border: 0.1px solid;
+  margin: 30px;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+  color: #7d7070;
+  
+  background-color: rgb(42, 62, 40);
+  
+  
+}
+
+#card1{
+  border: 1px solid;
+  margin: 20px;
+  border-radius: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+  
+}
+
+#imgcard1{
+  width: 282px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  
+  
+}
+
+#card2{
+  
+  border: 1px solid;
+  margin: 20px;
+  border-radius: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#imgcard2{
+  
+  width: 282px;
+  border-radius: 50px;
+  
+}
+
+
+#card3{
+  border: 1px solid;
+  margin: 20px;
+  border-radius: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+#imgcard3{
+  width: 282px;
+  border-radius: 50px;
+
+}
+
+
+
+
+#card4{
+  border: 1px solid;
+  margin: 20px;
+  border-radius: 50px;
+  
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+#imgcard4{
+  width: 282px;
+  border-radius: 50px;
+
+}
+
+#flexb1-btn{
+  margin: 30px 30px 19px ;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+#btn-cards{
+  width: 220px;
+  margin: 1px;
+  border: 0px;
+  border-radius: 5px;
+  background-color: black;
+  color: aliceblue;
+  
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  
+    background: #223b14;
+    text-align: center;
+    border-top: 2px solid rgb(35, 35, 32);
+}
+
+footer h3 {
+    color: rgb(164, 22, 22);
+    font-size: 24px;
+}
+
+footer a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: rgb(27, 27, 24);
+}
+
+footer p {
+    margin-top: 20px;
+    color: #999;
+}
+
+
